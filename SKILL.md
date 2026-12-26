@@ -4,6 +4,7 @@ description: Turns Discord chat history into a server lore wiki covering inside 
 metadata:
   author: infamouskun
   website: https://linktr.ee/infamouskun
+  version: "1.1.0"
 ---
 
 # Discord Lore Keeper
@@ -16,6 +17,15 @@ Preserve a community's shared history so that long-time members enjoy it and new
 - Optional: an existing lore page to extend, a preferred tone, and names or topics to leave out
 
 If the user gives only a topic and no source material, ask for messages or a short account. Lore is only worth keeping if it happened.
+
+## Reading copied Discord text
+
+- Discord shows a name only on the first message of a group. A message with just a time, such as `[9:03 PM]`, belongs to the last name above it.
+- The text in brackets after a name, or on a "Server Tag" line, is a server tag. It is not a role or part of the name.
+- "(edited)" means the wording may have changed after others replied. Say so when it matters to the result.
+- A number after an emoji is a reaction count. It shows interest, not who reacted.
+- Join notices, such as "Glad you're here, Kai", are posted by Discord. They are not chat messages.
+- If it is still unclear who wrote a message, say so instead of guessing.
 
 ## Process
 
@@ -34,7 +44,7 @@ A joke that is fun in a small channel can hurt when it becomes permanent. Before
 - **Flag for approval:** entries that tease a named member, or that quote someone directly.
 - Use display names only, or "a member" where approval is missing.
 
-List flagged entries separately so the user can ask those members before publishing.
+A nickname or joke that grew out of a painful moment counts as part of it, even if the messages look harmless on their own.
 
 ## Output format
 
@@ -54,15 +64,28 @@ List flagged entries separately so the user can ask those members before publish
 - **See also:** [related entries]
 
 ## Timeline
-| Date | Moment |
-|---|---|
-
-## Needs approval before publishing
-| Entry | Who to ask | Why |
-|---|---|---|
+- **[Date]:** [moment]
 ```
 
-Leave out any section that would be empty. When posting inside Discord, use bullet lists in place of tables, because Discord does not render Markdown tables.
+After the page, and outside it, add a private note for the user:
+
+```markdown
+**Needs approval before publishing**
+- **[Entry]:** ask [member], because [reason]
+
+**Left out**
+- [General reason, such as "a private moment"]
+```
+
+Keep this note separate, because the page may be pasted straight into a public channel. Do not repeat the sensitive detail in it.
+
+Leave out any section that would be empty.
+
+## Posting in Discord
+
+- Discord does not render Markdown tables, so use lists for anything that will be posted.
+- A message holds up to 2,000 characters. Split longer text at a heading or list item and label the parts, such as "1/2".
+- Write member names as plain text, without `@`, so that posting does not ping anyone.
 
 ## Style
 

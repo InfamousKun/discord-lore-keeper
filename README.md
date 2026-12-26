@@ -24,6 +24,12 @@ A skill for Claude. It works with pasted or exported text, so no bot is required
 
 Unzip `discord-lore-keeper.zip` into `~/.claude/skills/`.
 
+## What's new in 1.1.0
+
+- Reads text copied from Discord correctly, including grouped messages, server tags and edits
+- Keeps approval notes off the public page and leaves out jokes that grew from painful moments
+- Output fits Discord: no tables, and long text is split at the 2,000-character limit
+
 ## Try it
 
 > Turn these messages into a lore page for our server.
